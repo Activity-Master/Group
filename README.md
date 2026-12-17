@@ -3,7 +3,7 @@ The parent bom for the project
 
 ## Guiced dependency repository
 
-This project resolves `guiced.net:bom:2.7.0-SNAPSHOT` from GitHub Packages with snapshots enabled. To build it, add a
+This project resolves `com.guicedee:bom:2.7.0` from GitHub Packages with snapshots enabled. To build it, add a
 server with ID `packages` to `~/.m2/settings.xml`, using your GitHub username
 and a classic personal access token with `read:packages`. In your own
 application, use the same ID for the GitHub Packages repository at

@@ -3,9 +3,9 @@
     <modelVersion>4.1.0</modelVersion>
 
     <parent>
-        <groupId>guiced.net</groupId>
+        <groupId>com.guicedee</groupId>
         <artifactId>parent</artifactId>
-        <version>2.7.0-SNAPSHOT</version>
+        <version>2.7.0</version>
     </parent>
 
     <groupId>com.activity-master</groupId>
@@ -56,49 +56,49 @@
             </dependency>
 
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>apache-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>jakarta-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>standalone-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>hibernate-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>fasterxml-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
                 <version>${guiced.version}</version>
             </dependency>
             <dependency>
-                <groupId>guiced.net</groupId>
+                <groupId>com.guicedee</groupId>
                 <artifactId>tests-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
@@ -143,17 +143,17 @@
         </dependency>
 
         <dependency>
-            <groupId>guiced.net.services</groupId>
+            <groupId>com.guicedee.services</groupId>
             <artifactId>hibernate-core</artifactId>
         </dependency>
 
         <dependency>
-            <groupId>guiced.net.services</groupId>
+            <groupId>com.guicedee.services</groupId>
             <artifactId>hibernate-reactive</artifactId>
         </dependency>
 
         <dependency>
-            <groupId>guiced.net.services</groupId>
+            <groupId>com.guicedee.services</groupId>
             <artifactId>vertx-mutiny</artifactId>
         </dependency>
     </dependencies>
